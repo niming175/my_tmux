@@ -1,0 +1,6 @@
+# 可重新下载的 tmux 插件
+/tmux/plugins/
+/tmux/tmux-resurrect/
+
+# tmux-resurrect 生成的会话数据
+/tmux/resurrect/
